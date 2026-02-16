@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silver Oak University | Tech Fest 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+    .float { animation: float 4s ease-in-out infinite; }
+  </style>
+</head>
+<body class="bg-gray-950 text-white scroll-smooth overflow-x-hidden">
+
+<nav class="fixed w-full z-20 backdrop-blur-lg bg-white/10 border-b border-white/20 shadow-lg">
+  <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
+      Silver Oak University
+    </h1>
+    <a href="#register" class="px-5 py-2 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-full shadow-lg hover:scale-110 transition transform duration-300">
+      Register
+    </a>
+  </div>
+</nav>
+
+<section class="min-h-screen flex items-center justify-center text-center">
+  <div class="container mx-auto px-6 pt-24">
+    <h2 class="text-5xl md:text-7xl font-extrabold mb-6 bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent animate-pulse">
+      Tech Fest 2026
+    </h2>
+    <p class="text-xl md:text-2xl mb-6 text-gray-300">
+      Innovation | Technology | Creativity
+    </p>
+    <p class="mb-8 text-gray-400">
+      March 25-27, 2026 | Silver Oak University Campus
+    </p>
+    <div class="float">
+      <a href="#register" class="px-10 py-4 bg-gradient-to-r from-pink-500 to-indigo-600 rounded-full text-lg font-semibold shadow-2xl hover:scale-110 transition duration-300">
+        Register Now 🚀
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="register" class="py-20 text-center bg-gradient-to-r from-indigo-700 via-purple-700 to-pink-700">
+  <h2 class="text-4xl font-bold mb-6">Join Tech Fest 2026</h2>
+  <p class="mb-8 text-gray-200">Be part of the biggest tech celebration at Silver Oak University.</p>
+  <button class="px-12 py-4 bg-white text-indigo-700 font-bold rounded-full shadow-2xl hover:scale-110 transition duration-300">
+    Register Today ✨
+  </button>
+</section>
+
+<footer class="bg-black py-6 text-center text-gray-500">
+  <p>© 2026 Silver Oak University | Tech Fest</p>
+</footer>
+
+</body>
+</html>
